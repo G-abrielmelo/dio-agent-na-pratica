@@ -74,24 +74,25 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="884" height="618" alt="image" src="https://github.com/user-attachments/assets/24df2ca1-b406-41aa-9367-cbdc3540cf90" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="599" height="781" alt="image" src="https://github.com/user-attachments/assets/90704b7a-37b9-4e55-bee9-bda95784e89d" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="771" height="566" alt="image" src="https://github.com/user-attachments/assets/67464880-8856-47fe-a858-2affc58307d9" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="815" height="776" alt="image" src="https://github.com/user-attachments/assets/90aee333-c98e-446e-aa17-695b0fa3e518" />
+<img width="702" height="830" alt="image" src="https://github.com/user-attachments/assets/a7bc3dd9-2afd-469e-b604-84a23659b971" />
+
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi minha primeira vez configurando um harness e usando um agente a partir de arquivos de persona e skills. Achei interessante ver como as instruções mudam o comportamento do agente em cada tarefa. A explicação sobre MCP ficou clara, a dica no desafio ajudou sem entregar a resposta e o plano organizou o bootcamp em semanas. Como já uso IA para acompanhar meus estudos, o maior aprendizado foi entender a estrutura por trás do agente e como especificar melhor o que quero dele.
